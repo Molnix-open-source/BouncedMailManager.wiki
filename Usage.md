@@ -31,10 +31,10 @@ or Office 365 way
 
 ```php
 use Molnix\BouncedMailManager\BounceManager;
-use Molnix\BouncedMailManager\Clients\O365;
+use Molnix\BouncedMailManager\Clients\O365Client;
 
 $manager = new BounceManager();
-$manager->setClient(new O365('wind@example.com', $tenant_id, $client_id, $client_secret));
+$manager->setClient(new O365Client('wind@example.com', $tenant_id, $client_id, $client_secret));
 
 ```
 
